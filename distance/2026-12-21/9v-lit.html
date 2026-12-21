@@ -1,0 +1,105 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>9В · Литература · Сочинение по лирике А. С. Пушкина</title><style>
+*{box-sizing:border-box}body{margin:auto;max-width:820px;padding:20px;color:#1b304a;font:19px/1.48 Arial;background:var(--bg);--bg:#faf7f0;--c:#782439}body.r{--bg:#daeaf7;--c:#1f64aa}h1,h2,summary,b{color:var(--c)}h1{font: bold clamp(26px,5vw,39px)/1.12 Georgia;margin:15px 0}h2{font-size:23px;margin:12px 0}header,nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{font-weight:bold;font-size:16px}button,textarea,select{font:inherit;border:1px solid var(--c);border-radius:8px;padding:12px;color:var(--c);background:white;cursor:pointer}button:disabled{opacity:.42}button:hover:not(:disabled),button.on,#next{color:white;background:var(--c)}textarea{width:100%;color:#1b304a;cursor:text}summary{cursor:pointer;font-weight:bold;padding:10px 0}details div{max-height:42vh;overflow:auto;background:white;padding:13px;font:20px/1.5 Georgia}p,details div,#review{white-space:pre-wrap;overflow-wrap:anywhere}#choices button,label{display:block;width:100%;margin:9px 0;text-align:left}#review:not(:empty){border-left:4px solid #36584d;padding:12px;background:white;margin:16px 0}small{display:block;font-size:15px;margin:9px 0}nav{margin:22px 0}input{width:20px;height:20px}progress{width:100%;accent-color:var(--c)}#menu{width:100%;margin-bottom:20px}img{max-width:100%;max-height:230px}button{min-height:44px}
+:root{color-scheme:light}html{background:#eee9df}html:has(.r){background:#e5eff8}
+body{max-width:780px;padding:20px 24px 28px;background:transparent;--soft:#f7ede6;--ink:#1b304a;--bg:#faf7f0;--c:#782439;--g:#36584D;font:18px/1.48 Arial,sans-serif}
+body.r{background:transparent;--soft:#eaf3fb}
+button{border-radius:11px;transition:background .15s;border:1px solid #d5d3cd;color:var(--ink);font-weight:500;line-height:1.32}
+button:focus-visible,summary:focus-visible{outline:3px solid #b37724;outline-offset:3px}
+#menu{margin:0 0 16px;font-size:16px;text-overflow:ellipsis}
+header{margin-bottom:13px;font-size:15px;letter-spacing:.03em;color:var(--c)}
+#timer{font: bold 16px Arial;color:var(--c);background:#fff;border:0;min-width:99px;font-variant-numeric:tabular-nums}
+#hero{display:flex;align-items:center;justify-content:space-between;gap:14px}
+#hero button{padding:0;line-height:0;border:0;overflow:hidden;flex:none;box-shadow:0 2px 6px #1b304a24}
+#hero img{display:block;width:clamp(115px,29vw,228px);height:clamp(106px,21vw,146px);object-fit:cover}
+#hero .tall img{object-position:center 36%}
+#work{font:bold 12px/1.45 Arial;letter-spacing:.085em;text-transform:uppercase;color:#526357}
+h1{font: bold clamp(26px,5vw,39px)/1.12 Georgia,serif;margin:6px 0 4px;overflow-wrap:anywhere}
+.r h1{font-family:Arial,sans-serif}
+#book{margin:10px 0 0}summary{font-size:16px;padding:6px 0}
+#reading{font:19px/1.55 Georgia;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:12px}
+#route{display:flex;gap:6px;margin:17px 0 14px}#route span{height:6px;flex:1;background:#ffffff;border-radius:8px}#route .past{background:var(--g)}#route .here{background:var(--c)}
+main{background:white;border-radius:18px;padding:clamp(16px,4vw,30px);box-shadow:0 4px 18px #1b304a09}
+#stage{font-size:14px;letter-spacing:.02em;color:var(--c)}
+h2{font:bold clamp(22px,4vw,29px)/1.2 Georgia;margin:9px 0 14px;color:var(--ink)}
+.r h2{font-family:Arial,sans-serif}
+p{margin:10px 0 17px}
+#choices button{display:flex;align-items:center;gap:12px;padding:12px;font-size:17px;text-align:left;margin:10px 0}
+#choices button:last-child{margin-bottom:0}
+#choices button:before{content:attr(data-letter);display:grid;place-items:center;min-width:33px;height:33px;border-radius:50%;font-weight:bold;background:var(--soft);color:var(--c)}
+#choices .right.on{background:#e6f3eb;border-color:#538068;color:#234c38}
+#choices .right.on:before{content:"✓";color:white;background:#36584d}
+#choices .retry.on{background:#fff3dd;border-color:#c2822e;color:#784505}
+#choices .retry.on:before{content:"↻";background:#f7dfb4;color:#784505}
+#review:not(:empty){border-radius:8px;background:#edf5ef;margin:16px 0 0;font-size:17px}
+#review.try:not(:empty){background:#fff5e3;border-color:#ac6c18}
+#review.paper:not(:empty){background:#f4f6fb;border-color:#617b95}
+#answer{font-size:17px;border-color:#8f9da8;cursor:text;background:repeating-linear-gradient(#fff 0 29px,#e6ecf2 29px 30px);background-origin:content-box;line-height:30px}
+#check{background:var(--soft);color:var(--c);border:none;font-weight:bold;font-size:16px;width:100%}
+#next{padding:13px 22px;font-weight:bold}nav{margin:15px 0}small{color:#495668;font-size:14px}
+#game{padding-top:16px;margin-top:16px;border-top:1px solid #ddd}
+#game b{font-size:15px}#game p{margin:6px 0;font-size:17px}
+#game button{margin:4px 5px 3px 0;padding:9px;font-size:16px}
+#game .win{background:#36584d;color:white}#game .miss{background:#fff0d6;color:#783c00}
+dialog{background:var(--bg);color:#1b304a;border:none;max-width:92vw;border-radius:14px;text-align:center;padding:15px}
+dialog img{max-height:68vh;max-width:84vw;display:block;margin:auto}dialog::backdrop{background:#14263dd1}
+[hidden]{display:none!important}
+@media(max-width:520px){body{padding:12px 13px 21px;font-size:17px}#hero{gap:9px}#work{font-size:11px}#hero img{width:111px;height:108px}h1{font-size:25px}#choices button{font-size:16px;padding:10px;gap:9px}#route{margin:12px 0}#next{font-size:16px}nav button{font-size:16px}header{font-size:14px;margin-bottom:9px}}
+@media(hover:none){button:hover:not(.on):not(#next):not(.win):not(.miss){color:var(--ink);background:#fff}}
+</style><body><select id=menu aria-label="Выберите урок"></select><header><span id=who></span><button id=timer title="Запустить или приостановить таймер"></button></header><div id=hero><div><div id=work></div><h1 id=topic></h1></div><button hidden id=zoom aria-label="Рассмотреть иллюстрацию"><img id=thumb></button></div><dialog id=view><img id=big><p id=caption></p><button onclick="document.getElementById('view').close()">Закрыть</button></dialog><details id=book><summary>Открыть текст</summary><div id=reading></div></details><div id=route aria-hidden=true></div><progress hidden id=progress></progress><main><b id=stage></b><h2 id=title></h2><p id=promptText></p><div id=choices></div><textarea aria-label="Ваш ответ" hidden id=answer rows=4 placeholder="Запишите ответ здесь или в тетради"></textarea><small id=counter></small><button id=check>Проверить</button><div id=review role=status></div><section hidden id=game></section></main><nav><button id=back>Назад</button><button id=next>Далее →</button></nav><small>Ответы остаются на устройстве до закрытия страницы. Сохраните их и передайте учителю самостоятельно.</small>
+<script>
+const data=[{"id": "02_9V_Lit", "c": "9В", "t": "Сочинение по лирике А. С. Пушкина", "m": [2, 3, 21, 4], "q": [["Выберите тему", "В чат отправьте только букву темы. Тезис и цитаты оставьте в черновике.", ["Что даёт поэту право говорить с людьми? «Пророк» и «Я памятник себе воздвиг нерукотворный…»", "Где проходят границы свободы? «Из Пиндемонти» и «Отцы пустынники и жены непорочны…»"], -1, ""], ["Наметьте ход мысли", "Сформулируйте ответ на вопрос темы. Выберите по одной цитате из каждого стихотворения. Какое слово вы объясните в каждой из них?", [], 0, "Проверьте черновик. Есть ли в нём мысль, которая связывает оба текста?"]], "end": "Напишите связное сочинение. Объясните, как слова или образы каждого стихотворения подтверждают вашу мысль. Сопоставьте наблюдения и сделайте вывод. Ориентир — 130–170 слов.", "key": "Мой тезис отвечает на вопрос темы.|Я сверил обе цитаты и объяснил по одному слову или образу из каждого текста.|Я показал связь между стихотворениями и вернулся к тезису в выводе.|Я перечитал работу и исправил ошибки.", "hw": "Сдайте текст или фото тетради учителю. Домашнего задания нет.", "src": "30", "text": "ТЕМА А\nЧто даёт поэту право говорить с людьми?\nПророк\nДуховной жаждою томим,\nВ пустыне мрачной я влачился, —\nИ шестикрылый серафим\nНа перепутье мне явился.\nПерстами легкими как сон\nМоих зениц коснулся он.\nОтверзлись вещие зеницы,\nКак у испуганной орлицы.\nМоих ушей коснулся он, —\nИ их наполнил шум и звон:\nИ внял я неба содроганье,\nИ горний ангелов полет,\nИ гад морских подводный ход,\nИ дольней лозы прозябанье.\nИ он к устам моим приник,\nИ вырвал грешный мой язык,\nИ празднословный и лукавый,\nИ жало мудрыя змеи\nВ уста замершие мои\nВложил десницею кровавой.\nИ он мне грудь рассек мечом,\nИ сердце трепетное вынул,\nИ угль, пылающий огнем,\nВо грудь отверстую водвинул.\nКак труп в пустыне я лежал,\nИ Бога глас ко мне воззвал:\n«Восстань, пророк, и виждь, и внемли,\nИсполнись волею Моей,\nИ, обходя моря и земли,\nГлаголом жги сердца людей».\nЯ памятник себе воздвиг нерукотворный…\nExegi monumentum\nЯ памятник себе воздвиг нерукотворный,\nК нему не зарастет народная тропа,\nВознесся выше он главою непокорной\nАлександрийского столпа.\nНет, весь я не умру — душа в заветной лире\nМой прах переживет и тленья убежит —\nИ славен буду я, доколь в подлунном мире\nЖив будет хоть один пиит.\nСлух обо мне пройдет по всей Руси великой,\nИ назовет меня всяк сущий в ней язык,\nИ гордый внук славян, и финн, и ныне дикой\nТунгус, и друг степей калмык.\nИ долго буду тем любезен я народу,\nЧто чувства добрые я лирой пробуждал,\nЧто в мой жестокий век восславил я Свободу\nИ милость к падшим призывал.\nВеленью божию, о муза, будь послушна,\nОбиды не страшась, не требуя венца,\nХвалу и клевету приемли равнодушно\nИ не оспоривай глупца.\nТЕМА Б\nГде проходят границы свободы?\nИз Пиндемонти\nНе дорого ценю я громкие права,\nОт коих не одна кружится голова.\nЯ не ропщу о том, что отказали боги\nМне в сладкой участи оспоривать налоги\nИли мешать царям друг с другом воевать;\nИ мало горя мне, свободно ли печать\nМорочит олухов, иль чуткая цензура\nВ журнальных замыслах стесняет балагура.\nВсе это, видите ль, слова, слова, слова\nИные, лучшие, мне дороги права;\nИная, лучшая, потребна мне свобода:\nЗависеть от царя, зависеть от народа —\nНе все ли нам равно? Бог с ними.\nНикому\nОтчета не давать, себе лишь самому\nСлужить и угождать; для власти, для ливреи\nНе гнуть ни совести, ни помыслов, ни шеи;\nПо прихоти своей скитаться здесь и там,\nДивясь божественным природы красотам,\nИ пред созданьями искусств и вдохновенья\nТрепеща радостно в восторгах умиленья.\nВот счастье! вот права…\nОтцы пустынники и жены непорочны…\nОтцы пустынники и жены непорочны,\nЧтоб сердцем возлетать во области заочны,\nЧтоб укреплять его средь дольних бурь и битв,\nСложили множество божественных молитв;\nНо ни одна из них меня не умиляет,\nКак та, которую священник повторяет\nВо дни печальные Великого поста;\nВсех чаще мне она приходит на уста\nИ падшего крепит неведомою силой:\nВладыко дней моих! дух праздности унылой,\nЛюбоначалия, змеи сокрытой сей,\nИ празднословия не дай душе моей.\nНо дай мне зреть мои, о боже, прегрешенья,\nДа брат мой от меня не примет осужденья,\nИ дух смирения, терпения, любви\nИ целомудрия мне в сердце оживи."}], $=s=>document.getElementById(s),states=data.map(()=>({i:0,a:[],done:[],marks:[]}));let d,s,secs,id,clock,essay,n;
+data.forEach((v,i)=>$('menu').add(new Option(v.id.slice(1,2)+'. '+v.c+' · '+v.t,i)));$('menu').hidden=data.length===1;
+const art={};
+for(let list of Object.values(art))list.forEach((v,i)=>{if(typeof v==='number')list[i]=list[v]});const titles=['А. С. Пушкин','Л. Н. Толстой · «Кавказский пленник»','Русский язык','Русский язык','Л. Н. Толстой · «Кавказский пленник»','Л. Н. Толстой'];
+const tips={
+3:['Вспомни, кто остался в яме и что он сделал, когда Жилин полез наверх.','Сравни, сколько людей было дома в первый и во второй раз.','Вспомни, чего Абдул ждал от родных пленников.','Жилин говорит о том, что уже случилось, или о том, чего он боится?'],
+4:['Перенеси весь оборот. Где продолжается основное предложение после оборота?','От слова «звонок» задай вопрос «на что?».','Проверь, отвечают ли оба глагола на вопрос «что сделал?».'],
+5:['','Задай вопрос от сказуемого главной части ко всему сообщению.','Прочитай главную часть без придаточной. Какие слова нужно соединить?'],
+6:['Прочитай последние два слова цитаты вслух.','','Какое слово помогает сравнить ночь с другим временем суток?','Вспомни, где Жилину легче скрыться от преследователей.'],
+7:['Различай автора произведения и героя, который рассказывает о своём прошлом.','','К кому обращены слова «Будешь мазать?»','Найди в последнем отрывке слова о лице Вареньки.']};
+const hunts={
+'3.0':['Найди слова о том, как помогала Дина.',['«поддержал»','«тянет ручонками»'],1,'Дина тянула сверху. Снизу помогал Костылин.'],
+'3.1':['Какие слова Дины объясняют её первый отказ?',['«увидят, все дома»','«мне тебя жалко»'],0,'Именно слово «увидят» выдаёт её страх.'],
+'3.3':['Какое слово говорит о возможном наказании?',['«снеси»','«прибьют»'],1,'Будущее время помогает отличить опасение от того, что уже случилось.'],
+'6.0':['Найди слово, которое передаёт звук.',['«внизу»','«журчит»','«речка»'],1,'Глагол «журчит» помогает услышать воду.'],
+'6.1':['Какой повтор есть в тексте?',['«светлее, светлее»','«светло, светло»'],0,'С каждым мгновением тени становится меньше.'],
+'6.2':['Какая деталь показывает, как ярко светит месяц?',['«речка журчит»','«все листочки видны»'],1,'Можно разглядеть даже маленькие листья.'],
+'6.3':['Какое слово передаёт скорость движения месяца?',['«скорее»','«спешит»'],0,'«Спешит» относится к Жилину, «скорее» — к месяцу.']};
+function decorate(){
+ let a=+d.id[1],i=s.i;
+ $('who').textContent=d.c+'   /   '+(d.id.includes('Rus')?'Русский язык':'Литература')+' · '+d.m.reduce((a,b)=>a+b)+' мин';
+ $('work').textContent=d.id.includes('Rus')?'Практикум':titles[a-2];
+ let img=art[a]?.[i];$('zoom').hidden=!img;
+ if(img){$('thumb').src=img[0];$('thumb').alt=img[1];$('zoom').className=img[2]?'tall':'';$('zoom').onclick=()=>{$('big').src=img[0];$('big').alt=img[1];$('caption').textContent=img[1];$('view').showModal()}}
+ $('route').replaceChildren();for(let j=0;j<n+2;j++){let el=document.createElement('span');el.className=j===i?'here':j<i?'past':'';$('route').append(el)}
+ $('stage').textContent=(i<n?'Задание '+(i+1)+' из '+n:i===n?'Самостоятельная работа':'Завершение')+'  ·  '+d.m[i]+' мин';
+ $('review').className=i>n?'paper':'';$('game').hidden=true;$('game').replaceChildren()
+}
+function hunt(){
+ let i=s.i,h=hunts[+d.id[1]+'.'+i],g=$('game');g.replaceChildren();g.hidden=!h;if(!h)return;
+ let [q,words,k,why]=h,head=document.createElement('b'),p=document.createElement('p'),out=document.createElement('p');
+ head.textContent='Поиск по тексту · по желанию';p.textContent=q;g.append(head,p);out.setAttribute('role','status');
+ words.forEach((v,j)=>{let b=document.createElement('button');b.textContent=v;b.onclick=()=>{for(let x of g.querySelectorAll('button'))x.className='';b.className=j===k?'win':'miss';out.textContent=j===k?'✓ Деталь найдена. '+why:'Вернись к цитате и попробуй ещё раз.'};g.append(b)});g.append(out)
+}
+
+function start(){id=+$('menu').value;d=data[id];s=states[id];essay=d.id.startsWith('02');n=d.q.length;document.body.className=d.id.includes('Rus')?'r':'';$('who').textContent=d.c+' · '+(essay||d.c==='9В'?30:25)+' мин';$('topic').textContent=document.title=d.t;$('book').hidden=!d.text;$('book').open=false;show()}
+function display(){ $('timer').textContent=(clock?'Ⅱ ':'▶ ')+Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0')}
+$('timer').onclick=()=>{if(clock){clearInterval(clock);clock=null;display();return}if(!secs)secs=d.m[s.i]*60;let stop=Date.now()+secs*1000;clock=setInterval(()=>{secs=Math.max(0,Math.ceil((stop-Date.now())/1000));if(!secs){clearInterval(clock);clock=null}display()},250);display()}
+function reading(){let a=d.text.split('ТЕМА Б');$('reading').textContent=essay&&s.a[0]!=null?(s.a[0]===0?a[0]:'ТЕМА Б'+a[1]):d.text}
+function show(){clearInterval(clock);clock=null;let i=s.i;secs=d.m[i]*60;display();reading();$('progress').max=n+2;$('progress').value=i+1;$('stage').textContent=(i<n?'Задание '+(i+1):i===n?'Самостоятельная работа':'Завершение')+' · '+d.m[i]+' мин';let [t,p,opts,k,key]=i<n?d.q[i]:i===n?['Работа в тетради или на экране',d.end,[],0,d.key]:[essay?'Проверьте сочинение':'Домашнее задание'+(['04','06','07'].includes(d.id.slice(0,2))?' к 23 декабря':d.id.startsWith('05')?' к 22 декабря':''),d.hw,[],0,''];
+decorate();$('title').textContent=t;$('promptText').textContent=p;$('choices').replaceChildren();$('review').textContent='';$('back').disabled=!i;$('next').textContent=i>n?'Сохранить ответы ↓':'Далее →';$('next').disabled=i<n&&opts.length>0&&s.a[i]==null;
+$('answer').hidden=!!opts.length||i>n;$('answer').rows=i===n?9:4;$('answer').value=s.a[i]??'';$('counter').textContent='';$('answer').oninput=()=>{s.a[i]=$('answer').value;$('counter').textContent='Слов в ответе — '+(s.a[i].match(/\S+/g)||[]).length};if(!$('answer').hidden&&s.a[i])$('answer').oninput();
+$('check').hidden=!!opts.length||i>n||essay&&i===n;$('check').textContent=i===n?'Ответ записан. Сверить с образцом':'Я ответил. Сверить ход мысли';$('check').onclick=()=>{hunt();s.done[i]=true;$('review').textContent=key};if(s.done[i]){$('review').textContent=key;hunt()}
+opts.forEach((v,j)=>{let b=document.createElement('button');b.dataset.letter='АБВ'[j];b.textContent=v;b.className=s.a[i]===j?'on':'';b.onclick=()=>{s.a[i]=j;reading();[...$('choices').children].forEach(e=>e.className=e===b?'on':'');$('next').disabled=false;feedback()};$('choices').append(b)});
+function feedback(){
+ let j=s.a[i],ok=j===k,el=$('choices').children[j];$('game').hidden=true;$('review').className='';
+ if(k===-1){$('review').className='paper';$('review').textContent='Выбрана тема '+ 'АБ'[j]+'. Откройте текст выше, чтобы увидеть оба стихотворения.';return}
+ el.classList.add(ok?'right':'retry');$('review').className=ok?'':'try';
+ $('review').textContent=ok?'Верно. '+key:'Попробуйте ещё раз. '+tips[+d.id[1]][i];if(ok)hunt()
+}
+if(opts.length&&s.a[i]!=null)feedback();
+if(i>n&&essay)d.key.split('|').forEach((v,j)=>{let a=document.createElement('label'),b=document.createElement('input');b.type='checkbox';b.checked=!!s.marks[j];b.onchange=()=>s.marks[j]=b.checked;a.append(b,' '+v);$('choices').append(a)})
+if(i>n){$('review').textContent=report();$('check').hidden=true}}
+function report(){return d.c+' · '+d.t+'\n'+[...d.q.map((q,j)=>(j+1)+'. '+q[0]+' — '+(q[2][s.a[j]]||s.a[j]||'в тетради')),'Самостоятельная работа\n'+(s.a[n]||'в тетради')].join('\n')}
+$('next').onclick=()=>{if(s.i>n){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([report()],{type:'text/plain;charset=utf-8'}));a.download=d.id+'.txt';a.click();return}s.i++;show();scrollTo(0,0)};$('back').onclick=()=>{s.i--;show()};$('menu').onchange=start;start()
+</script><footer style="margin-top:20px"><a style="color:var(--c)" href="../">← Все дистанционные уроки</a></footer></body></html>
