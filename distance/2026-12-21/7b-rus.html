@@ -45,7 +45,29 @@ dialog img{max-height:68vh;max-width:84vw;display:block;margin:auto}dialog::back
 [hidden]{display:none!important}
 @media(max-width:520px){body{padding:12px 13px 21px;font-size:17px}#hero{gap:9px}#work{font-size:11px}#hero img{width:111px;height:108px}h1{font-size:25px}#choices button{font-size:16px;padding:10px;gap:9px}#route{margin:12px 0}#next{font-size:16px}nav button{font-size:16px}header{font-size:14px;margin-bottom:9px}}
 @media(hover:none){button:hover:not(.on):not(#next):not(.win):not(.miss){color:var(--ink);background:#fff}}
-#identity{margin:12px 0;font-size:16px}#pupil{display:block;box-sizing:border-box;width:100%;height:58px;min-height:58px;margin-top:8px;border-radius:12px;padding:0 14px;font:18px/1.35 Arial,sans-serif;color:#1b304a;background:#fff;border:1.5px solid #718497}#pupil:focus{border-color:var(--c);outline:3px solid var(--soft)}#identity label{display:block;font-size:18px}#pupil::placeholder{color:#53687d;opacity:1}#delivery{margin-top:16px;font-size:16px}#submitWork{width:100%;background:#36584d;color:white;font-weight:bold}#notice{font-weight:bold;color:#234c38;overflow-wrap:anywhere}#modes{display:flex;gap:6px;margin:6px 0 10px}#modes button{flex:1;padding:9px 3px;font-size:clamp(14px,4vw,16px);font-weight:bold}#modes [aria-pressed=true]{color:white;background:var(--c)}#cue{color:#36584D;font-size:16px;font-weight:bold;margin:8px 0 12px}#lessonExample{background:white;border-radius:12px;padding:12px;margin:12px 0}#lessonExample p{font-size:17px;margin:10px 0}#liveBadge{font-size:14px;color:#36584d}#choices .on{background:var(--c);color:white}#sendHint{font-size:15px;color:#36584d;font-weight:bold}</style><body><select id=menu aria-label="Выберите урок"></select><header><span id=who></span><button id=timer title="Запустить или приостановить таймер"></button><span id=liveBadge hidden>С учителем</span></header><div id=modes role=group aria-label="Режим урока"><button id=together>С учителем</button><button id=alone>Самостоятельно</button></div><div id=hero><div><div id=work></div><h1 id=topic></h1></div><button hidden id=zoom aria-label="Рассмотреть иллюстрацию"><img id=thumb></button></div><dialog id=view><img id=big><p id=caption></p><button onclick="document.getElementById('view').close()">Закрыть</button></dialog><details id=book><summary>Открыть текст</summary><div id=reading></div></details><div id=identity><label for=pupil><b>Фамилия и имя</b></label><input id=pupil maxlength=100 autocomplete=off placeholder="Введите фамилию и имя"><small>Класс уже выбран. Первые ответы на вопросы с выбором учитываются в баллах. Тему сочинения можно выбрать свободно.</small></div><details id=lessonExample hidden><summary>Разобрать пример</summary><p id=exampleText></p></details><div id=route aria-hidden=true></div><progress hidden id=progress></progress><main><b id=stage></b><div id=cue></div><h2 id=title></h2><p id=promptText></p><div id=choices></div><textarea aria-label="Ваш ответ" hidden id=answer rows=4 placeholder="Запишите ответ здесь или в тетради"></textarea><small id=counter></small><button id=check>Проверить</button><div id=review role=status></div><section hidden id=game></section><div id=delivery hidden><label><input type=checkbox id=paper> Часть работы в тетради. Фото отправлю отдельно.</label><small>Учитель получит ваше имя, класс и ответы. Проверьте их перед отправкой.</small><button id=submitWork>Отправить работу учителю</button><p role=status id=notice></p></div></main><nav><button id=back>Назад</button><button id=next>Далее →</button></nav><small>На последнем шаге нажмите «Отправить работу учителю». Скачивание файла сохраняет копию на устройстве.</small>
+#identity{margin:12px 0;font-size:16px}#pupil{display:block;box-sizing:border-box;width:100%;height:58px;min-height:58px;margin-top:8px;border-radius:12px;padding:0 14px;font:18px/1.35 Arial,sans-serif;color:#1b304a;background:#fff;border:1.5px solid #718497}#pupil:focus{border-color:var(--c);outline:3px solid var(--soft)}#identity label{display:block;font-size:18px}#pupil::placeholder{color:#53687d;opacity:1}#delivery{margin-top:16px;font-size:16px}#submitWork{width:100%;background:#36584d;color:white;font-weight:bold}#notice{font-weight:bold;color:#234c38;overflow-wrap:anywhere}#modes{display:flex;gap:6px;margin:6px 0 10px}#modes button{flex:1;padding:9px 3px;font-size:clamp(14px,4vw,16px);font-weight:bold}#modes [aria-pressed=true]{color:white;background:var(--c)}#cue{color:#36584D;font-size:16px;font-weight:bold;margin:8px 0 12px}#lessonExample{background:white;border-radius:12px;padding:12px;margin:12px 0}#lessonExample p{font-size:17px;margin:10px 0}#liveBadge{font-size:14px;color:#36584d}#choices .on{background:var(--c);color:white}#sendHint{font-size:15px;color:#36584d;font-weight:bold}#way{display:flex;gap:6px;margin:12px 0}
+#way button{flex:1;font-size:16px;padding:9px 5px}
+#way button[aria-pressed=true]{color:white;background:#1f64aa}
+#punct .row{padding:12px 0;border-top:1px solid #cadbe9}
+#punct .row>div:first-child{display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:5px}
+#punct .bare{font-size:14px;color:#36584d;padding:7px;background:white;border-color:#94b4a9}
+#punct .bare[aria-pressed=true]{background:#36584d;color:white}
+#punct .bare:disabled{visibility:hidden}
+#punct .phrase{display:flex;flex-wrap:wrap;row-gap:6px;align-items:center;margin:5px -5px}
+#punct .pair{display:inline-flex;align-items:center;gap:1px;max-width:100%}
+#punct .word,#punct .gap{padding:0 5px;color:#1b304a;font-size:19px;height:46px;background:white;border:1px solid transparent;position:relative;touch-action:manipulation}
+#punct .word{border-radius:6px}
+#punct .gap{flex:none;padding:0;width:36px;font:bold 29px/1 Arial;color:#416993;background:#e8f2fd;border-radius:9px}
+#punct .gap[aria-pressed=true]{background:#1f64aa;color:white}
+#punct .word[aria-pressed=true]{background:#edf6f1;color:#214c3f}
+#punct .word[aria-pressed=true]::after,.dashDemo{background:repeating-linear-gradient(90deg,#235444 0 11px,transparent 11px 14px,#235444 14px 17px,transparent 17px 20px)}
+#punct .word[aria-pressed=true]::after{content:'';position:absolute;bottom:4px;height:3px;left:1px;right:1px}
+.dashDemo{width:63px;height:3px;display:inline-block;vertical-align:middle}
+#punct .preview{color:#36584d;font-size:16px;margin:9px 0 0;overflow-wrap:anywhere}
+#punct .preview span{display:block;color:#1b304a}
+#punct button:focus-visible{outline:2px solid #1f64aa}
+@media(max-width:390px){#punct .word{font-size:17px;padding:0 3px}#punct .gap{width:33px}#way button{font-size:14px}}
+</style><body><select id=menu aria-label="Выберите урок"></select><header><span id=who></span><button id=timer title="Запустить или приостановить таймер"></button><span id=liveBadge hidden>С учителем</span></header><div id=modes role=group aria-label="Режим урока"><button id=together>С учителем</button><button id=alone>Самостоятельно</button></div><div id=hero><div><div id=work></div><h1 id=topic></h1></div><button hidden id=zoom aria-label="Рассмотреть иллюстрацию"><img id=thumb></button></div><dialog id=view><img id=big><p id=caption></p><button onclick="document.getElementById('view').close()">Закрыть</button></dialog><details id=book><summary>Открыть текст</summary><div id=reading></div></details><div id=identity><label for=pupil><b>Фамилия и имя</b></label><input id=pupil maxlength=100 autocomplete=off placeholder="Введите фамилию и имя"><small>Класс уже выбран. Первые ответы на вопросы с выбором учитываются в баллах. Тему сочинения можно выбрать свободно.</small></div><details id=lessonExample hidden><summary>Разобрать пример</summary><p id=exampleText></p></details><div id=route aria-hidden=true></div><progress hidden id=progress></progress><main><b id=stage></b><div id=cue></div><h2 id=title></h2><div id=way hidden><button id=tap7>Расставить на экране</button><button id=copy7>Переписать</button></div><p id=promptText></p><section id=punct hidden></section><div id=choices></div><textarea aria-label="Ваш ответ" hidden id=answer rows=4 placeholder="Запишите ответ здесь или в тетради"></textarea><small id=counter></small><button id=check>Проверить</button><div id=review role=status></div><section hidden id=game></section><div id=delivery hidden><label><input type=checkbox id=paper> Часть работы в тетради. Фото отправлю отдельно.</label><small>Учитель получит ваше имя, класс и ответы. Проверьте их перед отправкой.</small><button id=submitWork>Отправить работу учителю</button><p role=status id=notice></p></div></main><nav><button id=back>Назад</button><button id=next>Далее →</button></nav><small>На последнем шаге нажмите «Отправить работу учителю». Скачивание файла сохраняет копию на устройстве.</small>
 <script>
 const lessonModel=["Где поставить две запятые?", "Лена, закрыв за собой дверь, сняла пальто.", "Закрыв что? Дверь. За кем? За собой.\nБез оборота остаётся «Лена сняла пальто».", "Найдите добавочное действие и все зависимые слова."];const data=[{"id": "04_7B_Rus", "c": "7Б", "t": "Запятые при деепричастном обороте", "m": [3, 4, 4, 4, 8, 2], "q": [["Один оборот в двух местах", "Я улыбнулся, узнав знакомый голос.\nПеренеси оборот в начало, затем поставь после «я». Сколько запятых получится в каждом случае?", ["Одна и одна", "Одна и две", "Две и одна"], 1, "Узнав знакомый голос, я улыбнулся.\nЯ, узнав знакомый голос, улыбнулся.\nВ середине предложения отмечаем обе границы оборота."], ["Где заканчивается оборот?", "Ребята услышав звонок на урок вошли в класс.\nВыбери весь оборот.", ["услышав", "услышав звонок", "услышав звонок на урок"], 2, "Услышав что? Звонок. Звонок на что? На урок.\nРебята, услышав звонок на урок, вошли в класс."], ["Нужна ли запятая?", "Миша закрыл книгу и подошёл к окну.", ["Нет", "Да, перед «и»"], 0, "Миша что сделал? Закрыл и подошёл. Это два однородных сказуемых, их соединяет одиночный союз «и»."], ["Собери предложение", "Саша открыл дверь и вошёл в комнату.\nЗамени первое действие добавочным. Сохрани действующее лицо.", [], 0, "Открыв дверь, Саша вошёл в комнату. Саша и открыл дверь, и вошёл."]], "end": "Спиши, расставь запятые и подчеркни обороты целиком.\n1. Заметив старого друга я остановился.\n2. Лена улыбнулась и подняла руку.\n3. Мы закончили работу проверив все ответы.\n4. Петя надев тёплую куртку вышел во двор.", "key": "1. Заметив старого друга, я остановился.\n2. Лена улыбнулась и подняла руку.\n3. Мы закончили работу, проверив все ответы.\n4. Петя, надев тёплую куртку, вышел во двор.\nПроверь обе границы в № 4 и отсутствие запятой в № 2.", "hw": "Положив ключи в карман, я вышел из дома.\nПеренеси оборот в середину предложения. Запиши результат, расставь запятые и подчеркни весь оборот. Устно объясни, почему нужны две запятые.", "src": "", "text": ""}], $=s=>document.getElementById(s),states=data.map(()=>({i:0,a:[],done:[],marks:[]}));let d,s,secs,id,clock,essay,n;
 data.forEach((v,i)=>$('menu').add(new Option(v.id.slice(1,2)+'. '+v.c+' · '+v.t,i)));$('menu').hidden=data.length===1;
@@ -96,6 +118,99 @@ function syncMode(){
  $('cue').textContent=i>n?'Проверьте ответы и отправьте работу ниже.':live?(i===n?'Выполните работу. Нажмите «Далее» для отправки.':'Переходите дальше по команде учителя.'):(i===1?'Перед ответом можно открыть пример выше.':'');
  if(live){$('check').hidden=true;$('game').hidden=true;if(i<=n)$('stage').textContent=i<n?'Задание '+(i+1)+' из '+n:'Самостоятельная работа · '+d.m[i]+' мин'}
 }
+function markupTask(){
+ const panel=$('punct'),way=$('way');
+ panel.hidden=way.hidden=s.i!==n;
+ if(s.i!==n)return;
+ const sentences=d.end.split('\n').slice(1).map(l=>l.replace(/^\d+\. /,'').replace(/\.$/,'').split(' '));
+ if(!s.edit7)s.edit7={type:s.a[n]?'copy':'tap',draft:s.a[n]||'',rows:sentences.map(()=>({comma:[],line:[],bare:false}))};
+ const m=s.edit7;
+ const tap=m.type==='tap';
+ $('title').textContent='Запятые и границы оборота';
+ $('cue').textContent='Выбери способ работы. Отправится выбранный вариант.';
+ for(const val of ['tap','copy']){
+  $(val+'7').setAttribute('aria-pressed',String(m.type===val));
+  $(val+'7').onclick=()=>{
+   $('check').disabled=false;if(!tap)m.draft=$('answer').value;
+   m.type=val;s.a[n]=val==='copy'?m.draft:'';s.done[n]=false;
+   $('review').textContent='';$('answer').value=s.a[n];markupTask();persist()
+  }
+ }
+ $('answer').hidden=$('counter').hidden=tap;panel.hidden=!tap;
+ $('check').hidden=!s.solo;
+ if(!tap){
+  $('promptText').textContent=d.end+'\n\nВ тетради подчеркни обороты как обстоятельства. Если печатаешь, заключи их в квадратные скобки.';
+  $('answer').value=m.draft;s.a[n]=m.draft;
+  $('answer').oninput=()=>{m.draft=s.a[n]=$('answer').value;$('counter').textContent='Слов в ответе — '+(m.draft.match(/\S+/g)||[]).length};
+  $('answer').oninput();
+  $('check').textContent='Сверить с образцом';$('check').onclick=()=>{$('review').textContent=d.key+'\n'+correctLines()};
+  $('next').disabled=false;
+  return
+ }
+ $('promptText').textContent='Нажми на голубой промежуток, чтобы поставить запятую. Нажми на каждое слово оборота, чтобы подчеркнуть его как обстоятельство. Повторное нажатие отменяет выбор.';
+ panel.replaceChildren();
+ let legend=document.createElement('small');legend.innerHTML='Обстоятельство <span class="dashDemo"></span> · Если знаки и подчёркивание не нужны, нажми «Без изменений».';panel.append(legend);
+ function correctLines(){return 'Подчёркнутые обороты\n1. Заметив старого друга\n2. Оборота нет.\n3. проверив все ответы\n4. надев тёплую куртку'}
+ function result(i){
+  const r=m.rows[i],words=sentences[i],groups=[];
+  let text=words.map((w,j)=>w+(r.comma.includes(j)?',':'')).join(' ')+'.';
+  words.forEach((w,j)=>{if(r.line.includes(j)){if(r.line.includes(j-1))groups[groups.length-1]+=' '+w;else groups.push(w)}});
+  return {text,groups,done:r.bare||!!(r.line.length+r.comma.length)}
+ }
+ const ui=[];
+ function paint(){
+  let count=0;
+  let output=sentences.map((words,i)=>{
+   let r=m.rows[i],u=ui[i],a=result(i);
+   u.bare.disabled=!!(r.line.length+r.comma.length);u.bare.setAttribute('aria-pressed',String(r.bare));
+   u.bare.textContent=r.bare?'✓ Без изменений':'Без изменений';
+   for(let kind of ['comma','line'])u[kind].forEach((btn,j)=>{
+    let on=r[kind].includes(j);btn.setAttribute('aria-pressed',String(on));
+    if(kind==='comma')btn.textContent=on?',':'·'
+   });
+   u.preview.replaceChildren();
+   if(a.done){
+    count++;
+    let t=document.createElement('span');t.textContent=a.text;u.preview.append(t);
+    u.preview.append('Подчёркнуто — '+(a.groups.join(' / ')||'ничего'))
+   }
+   return (i+1)+'. '+a.text+'\n'+(r.bare?'Без изменений. Оборота нет.':a.done?'Подчёркнуто — '+(a.groups.join(' / ')||'ничего'):'Нет ответа.')
+  });
+  s.a[n]=count?'Разметка на экране\n'+output.join('\n'):'';
+  $('next').disabled=count!==4;$('check').disabled=count!==4;
+  $('progress7').textContent=count===4?'Все четыре предложения отмечены. Проверь работу и нажми «Далее».':'Отмечено предложений — '+count+' из 4.';
+  persist()
+ }
+ sentences.forEach((words,i)=>{
+  let row=document.createElement('div');row.className='row';row.innerHTML='<div><b>№ '+(i+1)+'</b><button class="bare">Без изменений</button></div><div class="phrase"></div><div class="preview"></div>';
+  let r=m.rows[i],u={bare:row.querySelector('.bare'),preview:row.querySelector('.preview'),comma:[],line:[]};ui.push(u);
+  function update(){s.done[n]=false;$('review').textContent='';paint()}
+  u.bare.setAttribute('aria-label','Без изменений, предложение '+(i+1));
+  u.bare.onclick=()=>{r.bare=!r.bare;update()};
+  words.forEach((word,j)=>{
+   const pair=document.createElement('span');pair.className='pair';
+   for(let kind of ['line','comma']){
+    let gap=kind==='comma';if(gap&&j===words.length-1)continue;
+    let btn=document.createElement('button');btn.className=gap?'gap':'word';btn.textContent=word;
+    btn.setAttribute('aria-label',(gap?'Запятая после слова ':'Подчеркнуть слово ')+word+', предложение '+(i+1));
+    btn.onclick=()=>{r.bare=false;r[kind]=r[kind].includes(j)?r[kind].filter(x=>x!==j):[...r[kind],j].sort((a,b)=>a-b);update()};
+    u[kind].push(btn);pair.append(btn)
+   }
+   if(j===words.length-1)pair.append('.');
+   row.querySelector('.phrase').append(pair)
+  });panel.append(row)
+ });
+ let status=document.createElement('small');status.id='progress7';status.setAttribute('role','status');panel.append(status);paint();
+ $('check').textContent='Проверить запятые и подчёркивание';
+ $('check').onclick=()=>{
+  const keys=[[[2],[0,1,2]],[[],[]],[[2],[3,4,5]],[[0,3],[1,2,3]]];
+  $('review').textContent=m.rows.map((r,i)=>{
+   let errors=[];if(String(r.comma)!==String(keys[i][0]))errors.push('запятые');if(String(r.line)!==String(keys[i][1]))errors.push('подчёркивание');
+   return (i+1)+'. '+(errors.length?'Проверь '+errors.join(' и ')+'.':'Верно.')
+  }).join('\n')+'\n\n'+d.key+'\n'+correctLines();
+ };
+}
+
 function show(){clearInterval(clock);clock=null;let i=s.i;secs=d.m[i]*60;display();reading();$('progress').max=n+2;$('progress').value=i+1;$('stage').textContent=(i<n?'Задание '+(i+1):i===n?'Самостоятельная работа':'Завершение')+' · '+d.m[i]+' мин';let [t,p,opts,k,key]=i<n?d.q[i]:i===n?['Работа в тетради или на экране',d.end,[],0,d.key]:[essay?'Проверьте сочинение':'Домашнее задание'+(['04','06','07'].includes(d.id.slice(0,2))?' к 23 декабря':d.id.startsWith('05')?' к 22 декабря':''),d.hw,[],0,''];
 decorate();$('title').textContent=t;$('promptText').textContent=p;$('choices').replaceChildren();$('review').textContent='';$('back').disabled=!i;$('next').textContent=i>n?'Сохранить ответы ↓':'Далее →';$('next').disabled=i<n&&opts.length>0&&s.a[i]==null;
 $('answer').hidden=!!opts.length||i>n;$('answer').rows=i===n?9:4;$('answer').value=s.a[i]??'';$('counter').textContent='';$('answer').oninput=()=>{s.a[i]=$('answer').value;$('counter').textContent='Слов в ответе — '+(s.a[i].match(/\S+/g)||[]).length};if(!$('answer').hidden&&s.a[i])$('answer').oninput();
@@ -110,7 +225,7 @@ function feedback(){
 }
 if(opts.length&&s.a[i]!=null)feedback();
 if(i>n&&essay)d.key.split('|').forEach((v,j)=>{let a=document.createElement('label'),b=document.createElement('input');b.type='checkbox';b.checked=!!s.marks[j];b.onchange=()=>s.marks[j]=b.checked;a.append(b,' '+v);$('choices').append(a)})
-if(i>n){$('review').textContent=report();$('check').hidden=true}syncMode();if(ready)redraw()}
+if(i>n){$('review').textContent=report();$('check').hidden=true}syncMode();$('check').disabled=false;$('counter').hidden=false;markupTask();if(ready)redraw()}
 function report(){return d.c+' · '+d.t+'\n'+[...d.q.map((q,j)=>(j+1)+'. '+q[0]+' — '+(q[2][s.a[j]]||s.a[j]||'в тетради')),'Самостоятельная работа\n'+(s.a[n]||'в тетради')].join('\n')}
 $('next').onclick=()=>{if(s.i>n){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pupil.value+'\n'+report()],{type:'text/plain;charset=utf-8'}));a.download=d.id+'.txt';a.click();return}s.i++;show();scrollTo(0,0)};$('back').onclick=()=>{s.i--;show();scrollTo(0,0)};let ready=false;start();ready=true;
 $('together').onclick=()=>{s.solo=false;show()};$('alone').onclick=()=>{s.solo=true;show()};
@@ -148,6 +263,7 @@ function payload(){
   answers.items.push(item)
  });
  answers.independent=(s.a[n]||'').trim();
+ if(s.edit7?.type==='tap')answers.markup=s.edit7.rows;
  open.push('Самостоятельная работа\n'+(answers.independent||'В тетради'));
  if(answers.notebook)open.push('Ученик отправит фото тетради отдельно.');
  const stamp=new Date().toISOString();
